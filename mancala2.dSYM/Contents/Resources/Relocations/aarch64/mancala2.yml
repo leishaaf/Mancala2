@@ -1,0 +1,19 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     mancala2
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _init, symObjAddr: 0x0, symBinAddr: 0x1000028B0, symSize: 0xAC }
+  - { offsetInCU: 0x41, offset: 0x41, size: 0x8, addend: 0x0, symName: _init, symObjAddr: 0x0, symBinAddr: 0x1000028B0, symSize: 0xAC }
+  - { offsetInCU: 0x9D, offset: 0x9D, size: 0x8, addend: 0x0, symName: _gameOver, symObjAddr: 0xAC, symBinAddr: 0x10000295C, symSize: 0x1FC }
+  - { offsetInCU: 0x14D, offset: 0x14D, size: 0x8, addend: 0x0, symName: _handleCapture, symObjAddr: 0x2A8, symBinAddr: 0x100002B58, symSize: 0x208 }
+  - { offsetInCU: 0x1AD, offset: 0x1AD, size: 0x8, addend: 0x0, symName: _calculateTurn, symObjAddr: 0x4B0, symBinAddr: 0x100002D60, symSize: 0x398 }
+  - { offsetInCU: 0x237, offset: 0x237, size: 0x8, addend: 0x0, symName: _printScore, symObjAddr: 0x848, symBinAddr: 0x1000030F8, symSize: 0x68 }
+  - { offsetInCU: 0x25B, offset: 0x25B, size: 0x8, addend: 0x0, symName: _printBoard, symObjAddr: 0x8B0, symBinAddr: 0x100003160, symSize: 0x1EC }
+  - { offsetInCU: 0x2B7, offset: 0x2B7, size: 0x8, addend: 0x0, symName: _currMoveEmpty, symObjAddr: 0xA9C, symBinAddr: 0x10000334C, symSize: 0x70 }
+  - { offsetInCU: 0x309, offset: 0x309, size: 0x8, addend: 0x0, symName: _capturePossible, symObjAddr: 0xB0C, symBinAddr: 0x1000033BC, symSize: 0x1F4 }
+  - { offsetInCU: 0x3AF, offset: 0x3AF, size: 0x8, addend: 0x0, symName: _extraTurnPossible, symObjAddr: 0xD00, symBinAddr: 0x1000035B0, symSize: 0x144 }
+  - { offsetInCU: 0x447, offset: 0x447, size: 0x8, addend: 0x0, symName: _choseSafestOption, symObjAddr: 0xE44, symBinAddr: 0x1000036F4, symSize: 0x58 }
+  - { offsetInCU: 0x47D, offset: 0x47D, size: 0x8, addend: 0x0, symName: _makePlay, symObjAddr: 0xE9C, symBinAddr: 0x10000374C, symSize: 0x268 }
+  - { offsetInCU: 0x507, offset: 0x507, size: 0x8, addend: 0x0, symName: _switchTurns, symObjAddr: 0x1104, symBinAddr: 0x1000039B4, symSize: 0x240 }
+  - { offsetInCU: 0x5D3, offset: 0x5D3, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x1344, symBinAddr: 0x100003BF4, symSize: 0xA4 }
+...
